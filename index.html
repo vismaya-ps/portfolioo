@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vismaya P S | Portfolio</title>
+
+<style>
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* ===== BODY ===== */
+body {
+  background: #000000;
+  color: #eaeaea;
+  overflow-x: hidden;
+}
+
+/* ===== NAVBAR ===== */
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 14px 0;
+  background: rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(10px);
+  text-align: center;
+  z-index: 1000;
+  border-bottom: 1px solid #111;
+}
+
+nav a {
+  color: #9ca3af;
+  text-decoration: none;
+  margin: 0 18px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #00ffcc;
+  text-shadow: 0 0 10px #00ffcc;
+}
+
+/* ===== HERO ===== */
+header {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 18px;
+}
+
+.profile-img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #00ffcc;
+  box-shadow: 0 0 35px rgba(0, 255, 204, 0.8);
+  animation: pulse 3s infinite alternate;
+}
+
+@keyframes pulse {
+  from { box-shadow: 0 0 20px #00ffcc; }
+  to { box-shadow: 0 0 45px #00ffcc; }
+}
+
+header h1 {
+  font-size: 3rem;
+  color: #00ffcc;
+}
+
+header p {
+  font-size: 1.2rem;
+  color: #9ca3af;
+}
+
+/* ===== SECTIONS ===== */
+section {
+  max-width: 1100px;
+  margin: 110px auto;
+  padding: 0 20px;
+}
+
+section h2 {
+  text-align: center;
+  font-size: 2.4rem;
+  margin-bottom: 40px;
+  color: #00ffcc;
+}
+
+/* ===== ABOUT ===== */
+.about-box {
+  background: #050505;
+  border-radius: 20px;
+  padding: 35px;
+  line-height: 1.9;
+  font-size: 1.05rem;
+  box-shadow: 0 0 25px rgba(0, 255, 204, 0.15);
+  border: 1px solid #111;
+}
+
+.about-box p {
+  margin-bottom: 18px;
+}
+
+/* ===== SKILLS ===== */
+.skills {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.skill {
+  padding: 22px;
+  text-align: center;
+  background: #050505;
+  border-radius: 15px;
+  transition: 0.3s;
+  border: 1px solid #111;
+}
+
+.skill:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 25px #00ffcc;
+  color: #00ffcc;
+}
+
+/* ===== CERTIFICATIONS ===== */
+.cert-list {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 22px;
+}
+
+.cert-list li a {
+  display: block;
+  padding: 20px;
+  background: #050505;
+  border-radius: 16px;
+  text-decoration: none;
+  color: #eaeaea;
+  transition: 0.3s;
+  border: 1px solid #111;
+}
+
+.cert-list li a:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0 30px #00ffcc;
+  color: #00ffcc;
+}
+
+/* ===== CONTACT ===== */
+.contact {
+  text-align: center;
+}
+
+.contact a {
+  display: inline-block;
+  padding: 16px 45px;
+  border-radius: 50px;
+  background: linear-gradient(135deg, #00ffcc, #00bfa6);
+  color: #000;
+  font-weight: bold;
+  text-decoration: none;
+  box-shadow: 0 0 30px rgba(0, 255, 204, 0.7);
+}
+
+/* ===== FOOTER ===== */
+footer {
+  text-align: center;
+  padding: 45px 10px;
+  color: #777;
+  border-top: 1px solid #111;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 600px) {
+  header h1 { font-size: 2.2rem; }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#certifications">Certifications</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<header>
+  <img src="profile.jpeg" alt="Vismaya P S" class="profile-img">
+  <h1>Vismaya P S</h1>
+  <p>B.Tech CSE (Cyber Security)</p>
+</header>
+
+<section id="about">
+  <h2>About Me</h2>
+  <div class="about-box">
+    <p>
+      I am a dedicated B.Tech Computer Science Engineering student specializing in
+      <strong>Cyber Security</strong>, with a strong interest in protecting digital
+      systems and building secure applications.
+    </p>
+    <p>
+      My academic journey has helped me develop a solid foundation in programming,
+      networking concepts, and security fundamentals. I enjoy learning about
+      ethical hacking, cloud security, and system hardening techniques.
+    </p>
+    <p>
+      I actively participate in technical programs, certifications, and innovation
+      initiatives such as YIP, which have enhanced my problem-solving skills and
+      practical understanding of real-world security challenges.
+    </p>
+    <p>
+      As an aspiring engineer, my goal is to contribute to creating safe, reliable,
+      and future-ready digital solutions while continuously improving my technical
+      expertise.
+    </p>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills">
+    <div class="skill">C / C++</div>
+    <div class="skill">Python</div>
+    <div class="skill">HTML & CSS</div>
+    <div class="skill">Shell Scripting</div>
+    <div class="skill">Cyber Security Basics</div>
+  </div>
+</section>
+
+<section id="certifications">
+  <h2>Certifications</h2>
+
+  <ul class="cert-list">
+    <li>
+      <a href="certificates/aws_academy.pdf" target="_blank">
+        AWS Academy Certification
+      </a>
+    </li>
+
+    <li>
+      <a href="certificates/technovalley.pdf" target="_blank">
+        Certification from Technovalley
+      </a>
+    </li>
+
+    <li>
+      <a href="certificates/ims_cloud_security.pdf" target="_blank">
+        IMS Cloud Security Certification
+      </a>
+    </li>
+
+    <li>
+      <a href="certificates/digital_101.pdf" target="_blank">
+        Digital 101 – 30 Hours
+      </a>
+    </li>
+
+    <li>
+      <a href="certificates/yip_idea_1.pdf" target="_blank">
+        YIP Idea – 1
+      </a>
+    </li>
+
+    <li>
+      <a href="certificates/yip_idea_2.pdf" target="_blank">
+        YIP Idea – 2
+      </a>
+    </li>
+
+    <li>
+      <a href="certificates/yip.pdf" target="_blank">
+        YIP Certificate
+      </a>
+    </li>
+  </ul>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact</h2>
+  <a href="mailto:sk7940468@gmail.com">sk7940468@gmail.com</a>
+</section>
+
+<footer>
+  © 2026 Vismaya P S | Cyber Security Portfolio
+</footer>
+
+</body>
+</html>
